@@ -1,18 +1,13 @@
 {
   "files": {
-    "main.css": "/static/css/main.042edb03.css",
-    "main.js": "/static/js/main.cc0cde31.js",
-    "static/media/dab.png": "/static/media/dab.5d6c866abd5aa5c85011.png",
-    "static/media/currapay.png": "/static/media/currapay.7d632aab60953c4b77d0.png",
-    "static/media/iptcp.png": "/static/media/iptcp.2a75d7cda71871582628.png",
-    "static/media/pdl.png": "/static/media/pdl.3634715fc7c3e3bb857b.png",
-    "static/media/cache.png": "/static/media/cache.53f6e60634ea2d9f32e6.png",
+    "main.css": "/static/css/main.42eab8d7.css",
+    "main.js": "/static/js/main.38ca64fa.js",
     "index.html": "/index.html",
-    "main.042edb03.css.map": "/static/css/main.042edb03.css.map",
-    "main.cc0cde31.js.map": "/static/js/main.cc0cde31.js.map"
+    "main.42eab8d7.css.map": "/static/css/main.42eab8d7.css.map",
+    "main.38ca64fa.js.map": "/static/js/main.38ca64fa.js.map"
   },
   "entrypoints": [
-    "static/css/main.042edb03.css",
-    "static/js/main.cc0cde31.js"
+    "static/css/main.42eab8d7.css",
+    "static/js/main.38ca64fa.js"
   ]
 }
