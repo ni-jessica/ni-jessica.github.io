@@ -15,10 +15,6 @@ export const About = () => {
           <p className="hover:animate-wiggle">🎓</p>
           <p>Brown University '25</p>
         </div>
-        <div className="flex space-x-2">
-          <p className="hover:animate-wiggle">🩷</p>
-          <p>Photography, pilates, trying local restaurants</p>
-        </div>
       </div>
     </div>
   );
