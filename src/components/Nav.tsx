@@ -26,7 +26,7 @@ export const Nav = (props: CustomizationProps) => {
          JESSICA NI
         </div>
         <div className="text-xl flex flex-col md:space-y-2">
-          <a
+          {/* <a
             className="hover:text-accent group hidden md:inline-flex"
             href="#about"
           >
@@ -76,7 +76,7 @@ export const Nav = (props: CustomizationProps) => {
               </svg>
             </span>
             Projects
-          </a>
+          </a> */}
           <ContactInfo />
         </div>
 

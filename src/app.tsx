@@ -1,6 +1,6 @@
 import { Nav } from "./components/Nav";
 import { About } from "./components/About";
-import { Projects } from "./components/Projects";
+// import { Projects } from "./components/Projects";
 import { Background } from "./components/Experience";
 import { useState } from "react";
 import FavoriteIcon from "@mui/icons-material/Favorite";
@@ -37,7 +37,7 @@ export const App = () => {
         <div className="space-y-24 pt-16 md:pt-0 md:space-y-28">
           <About />
           <Background />
-          <Projects />
+          {/* <Projects /> */}
           <div
             id="footer"
             className="align-bottom flex justify-between text-center md:text-left text-muted"
